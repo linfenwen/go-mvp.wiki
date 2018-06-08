@@ -2,6 +2,7 @@ Welcome to the go-mvp wiki!
 
 ## go build in function
 [make, new, len, cap](https://blog.csdn.net/uudou/article/details/52241534)
+
 [go slice theory](https://halfrost.com/go_slice/)
 
 
