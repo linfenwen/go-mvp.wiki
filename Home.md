@@ -8,3 +8,5 @@ Welcome to the go-mvp wiki!
 ## Design Tools
 [Sketch](https://www.sketchapp.com/)
 
+## Awesome Go Interview Questions and Answers
+[Awesome Go Interview Questions and Answers](https://goquiz.github.io/#lang-spec)
