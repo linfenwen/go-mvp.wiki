@@ -10,3 +10,6 @@ Welcome to the go-mvp wiki!
 
 ## Awesome Go Interview Questions and Answers
 [Awesome Go Interview Questions and Answers](https://goquiz.github.io/#lang-spec)
+
+## Package
+[reflect](https://golang.org/pkg/reflect/#Kind)
