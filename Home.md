@@ -14,5 +14,7 @@ Welcome to the go-mvp wiki!
 ## Package
 [reflect](https://golang.org/pkg/reflect/#Kind)
 
+[View Package](https://golang.org/pkg/)
+
 ## godoc - A documentation browser for any Go open source package.
 [godoc](https://godoc.org/sync#WaitGroup)
